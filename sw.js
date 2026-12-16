@@ -1,5 +1,5 @@
 // 오프라인에서도 색칠 앱이 열리도록 파일을 휴대폰에 저장해 두는 일꾼(서비스 워커)
-const CACHE = 'paint-v4';
+const CACHE = 'paint-v5';
 const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
